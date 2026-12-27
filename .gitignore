@@ -9,3 +9,7 @@ data/processed/spx_quotes.csv
 data/processed/spx_forward.csv
 data/processed/comparison.csv
 data/processed/exclusions.csv
+
+# Local tool settings
+CLAUDE.md
+.claude/
